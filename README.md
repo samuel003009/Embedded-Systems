@@ -81,7 +81,7 @@ Build your smart car using Arduino, Raspberry Pi (or other embedded platforms li
 
 
 ## UART
-#### 1. 邏輯分析儀的GND接到ESP32的GND，CH0接到TX(GPIO1)
+1. 邏輯分析儀的GND接到ESP32的GND，CH0接到TX(GPIO1)
 2. Arduino IDE : 設定Baud rate=9600，每0.5秒在螢幕上印出Hello world!
 <img width="865" height="487" alt="image" src="https://github.com/user-attachments/assets/2044b5d6-6dd6-4c3b-a877-cac93b6a5dd1" />
 
